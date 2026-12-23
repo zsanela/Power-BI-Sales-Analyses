@@ -11,3 +11,4 @@ Data modeling - Relationship established among table
 File format - .pbix for development and PNG for dashboard previws
 Screenshots / Demos:
 https://github.com/zsanela/Power-BI-Sales-Analyses/blob/main/Page1.PNG
+https://github.com/zsanela/Power-BI-Sales-Analyses/blob/main/Capture2.PNG
