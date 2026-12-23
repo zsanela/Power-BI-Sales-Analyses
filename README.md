@@ -13,3 +13,5 @@ Screenshots / Demos:
 https://github.com/zsanela/Power-BI-Sales-Analyses/blob/main/Page1.PNG
 
 https://github.com/zsanela/Power-BI-Sales-Analyses/blob/main/Capture2.PNG
+
+https://github.com/zsanela/Power-BI-Sales-Analyses/blob/main/Capture3.PNG
