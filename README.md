@@ -9,5 +9,5 @@ Power Query data transformation
 DAX( Data Analusis Expressions) used for calculate mesures for rows inside the table while using formulas
 Data modeling - Relationship established among table
 File format - .pbix for development and PNG for dashboard previws
-
+Screenshots / Demos:
 https://github.com/zsanela/Power-BI-Sales-Analyses/blob/main/Page1.PNG
