@@ -1,14 +1,15 @@
 # Power-BI-Sales-Analyses
-A dynamic, interactive data visualization tool built to explore: Orders,Cookies Types and Customers tables.
+A dynamic, interactive data visualization tool built to explore the Orders, Cookie Types, and Customers tables.
 
-Analyzing Resources Sales  Dashboard is a visually  and analytical Power BI report designed to help companies explore sales, profits, seasonal or weeks demand spikes, product profitability, distinct customers, orders,profit margin %.
+The Analyzing Resources Sales Dashboard is a visual, analytical Power BI report designed to help companies explore sales, profits, seasonal or weekly demand spikes, product profitability, distinct customers, orders, and profit margin %.
 
-The dashboard was built using the folowing tools:
-Power BI Desktop Main data visualation
-Power Query data transformation
-DAX( Data Analusis Expressions) used for calculate mesures for rows inside the table while using formulas
-Data modeling - Relationship established among tables
-File format - .pbix for development and PNG for dashboard previws
+The dashboard was built using the following tools:
+- **Power BI Desktop**: Main data visualization
+- **Power Query**: Data transformation
+- **DAX (Data Analysis Expressions)**: Used to calculate measures for rows in the table through formulas
+- **Data Modeling**: Relationships established among tables
+- **File Format**: .pbix for development and .png for dashboard previews
+
 
 Screenshots / Demos:
 
